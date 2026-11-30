@@ -1,0 +1,32 @@
+[
+  { "nodeid": 0, "depth": 0, "split": "f27", "split_condition": 0.142399997, "yes": 1, "no": 2, "missing": 2 , "children": [
+    { "nodeid": 1, "depth": 1, "split": "f23", "split_condition": 967, "yes": 3, "no": 4, "missing": 4 , "children": [
+      { "nodeid": 3, "leaf": 0.550000012 }, 
+      { "nodeid": 4, "leaf": -0.349999994 }
+    ]}, 
+    { "nodeid": 2, "depth": 1, "split": "f20", "split_condition": 14.8500004, "yes": 5, "no": 6, "missing": 6 , "children": [
+      { "nodeid": 5, "leaf": 0.138461545 }, 
+      { "nodeid": 6, "leaf": -0.558904171 }
+    ]}
+  ]},
+  { "nodeid": 0, "depth": 0, "split": "f7", "split_condition": 0.0507399999, "yes": 1, "no": 2, "missing": 2 , "children": [
+    { "nodeid": 1, "depth": 1, "split": "f20", "split_condition": 16.8400002, "yes": 3, "no": 4, "missing": 4 , "children": [
+      { "nodeid": 3, "leaf": 0.444871634 }, 
+      { "nodeid": 4, "leaf": -0.0854810625 }
+    ]}, 
+    { "nodeid": 2, "depth": 1, "split": "f22", "split_condition": 114.599998, "yes": 5, "no": 6, "missing": 6 , "children": [
+      { "nodeid": 5, "leaf": -0.0398602486 }, 
+      { "nodeid": 6, "leaf": -0.459444374 }
+    ]}
+  ]},
+  { "nodeid": 0, "depth": 0, "split": "f27", "split_condition": 0.142399997, "yes": 1, "no": 2, "missing": 2 , "children": [
+    { "nodeid": 1, "depth": 1, "split": "f20", "split_condition": 16.8400002, "yes": 3, "no": 4, "missing": 4 , "children": [
+      { "nodeid": 3, "leaf": 0.375706911 }, 
+      { "nodeid": 4, "leaf": -0.140302315 }
+    ]}, 
+    { "nodeid": 2, "depth": 1, "split": "f16", "split_condition": 0.1197, "yes": 5, "no": 6, "missing": 6 , "children": [
+      { "nodeid": 5, "leaf": -0.370604932 }, 
+      { "nodeid": 6, "leaf": 0.235393599 }
+    ]}
+  ]}
+]

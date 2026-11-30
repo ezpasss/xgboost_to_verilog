@@ -1,0 +1,193 @@
+{
+  "feature_bits": 12,
+  "leaf_bits": 8,
+  "sum_bits": 10,
+  "k": 7,
+  "class_rule": "sum_q > 0",
+  "used_features": [
+    7,
+    16,
+    20,
+    22,
+    23,
+    27
+  ],
+  "scale": {
+    "7": 20352.882703777337,
+    "16": 10340.90909090909,
+    "20": 113.6237513873474,
+    "22": 16.301751592356688,
+    "23": 0.96262341325811,
+    "27": 14072.164948453608
+  },
+  "trees": [
+    {
+      "nodeid": 0,
+      "depth": 0,
+      "split": "f27",
+      "split_condition": 0.142399997,
+      "yes": 1,
+      "no": 2,
+      "missing": 2,
+      "children": [
+        {
+          "nodeid": 1,
+          "depth": 1,
+          "split": "f23",
+          "split_condition": 967,
+          "yes": 3,
+          "no": 4,
+          "missing": 4,
+          "children": [
+            {
+              "nodeid": 3,
+              "leaf": 0.550000012,
+              "leaf_q": 70
+            },
+            {
+              "nodeid": 4,
+              "leaf": -0.349999994,
+              "leaf_q": -45
+            }
+          ],
+          "threshold_q": 931
+        },
+        {
+          "nodeid": 2,
+          "depth": 1,
+          "split": "f20",
+          "split_condition": 14.8500004,
+          "yes": 5,
+          "no": 6,
+          "missing": 6,
+          "children": [
+            {
+              "nodeid": 5,
+              "leaf": 0.138461545,
+              "leaf_q": 18
+            },
+            {
+              "nodeid": 6,
+              "leaf": -0.558904171,
+              "leaf_q": -72
+            }
+          ],
+          "threshold_q": 1687
+        }
+      ],
+      "threshold_q": 2004
+    },
+    {
+      "nodeid": 0,
+      "depth": 0,
+      "split": "f7",
+      "split_condition": 0.0507399999,
+      "yes": 1,
+      "no": 2,
+      "missing": 2,
+      "children": [
+        {
+          "nodeid": 1,
+          "depth": 1,
+          "split": "f20",
+          "split_condition": 16.8400002,
+          "yes": 3,
+          "no": 4,
+          "missing": 4,
+          "children": [
+            {
+              "nodeid": 3,
+              "leaf": 0.444871634,
+              "leaf_q": 57
+            },
+            {
+              "nodeid": 4,
+              "leaf": -0.0854810625,
+              "leaf_q": -11
+            }
+          ],
+          "threshold_q": 1913
+        },
+        {
+          "nodeid": 2,
+          "depth": 1,
+          "split": "f22",
+          "split_condition": 114.599998,
+          "yes": 5,
+          "no": 6,
+          "missing": 6,
+          "children": [
+            {
+              "nodeid": 5,
+              "leaf": -0.0398602486,
+              "leaf_q": -5
+            },
+            {
+              "nodeid": 6,
+              "leaf": -0.459444374,
+              "leaf_q": -59
+            }
+          ],
+          "threshold_q": 1868
+        }
+      ],
+      "threshold_q": 1033
+    },
+    {
+      "nodeid": 0,
+      "depth": 0,
+      "split": "f27",
+      "split_condition": 0.142399997,
+      "yes": 1,
+      "no": 2,
+      "missing": 2,
+      "children": [
+        {
+          "nodeid": 1,
+          "depth": 1,
+          "split": "f20",
+          "split_condition": 16.8400002,
+          "yes": 3,
+          "no": 4,
+          "missing": 4,
+          "children": [
+            {
+              "nodeid": 3,
+              "leaf": 0.375706911,
+              "leaf_q": 48
+            },
+            {
+              "nodeid": 4,
+              "leaf": -0.140302315,
+              "leaf_q": -18
+            }
+          ],
+          "threshold_q": 1913
+        },
+        {
+          "nodeid": 2,
+          "depth": 1,
+          "split": "f16",
+          "split_condition": 0.1197,
+          "yes": 5,
+          "no": 6,
+          "missing": 6,
+          "children": [
+            {
+              "nodeid": 5,
+              "leaf": -0.370604932,
+              "leaf_q": -47
+            },
+            {
+              "nodeid": 6,
+              "leaf": 0.235393599,
+              "leaf_q": 30
+            }
+          ],
+          "threshold_q": 1238
+        }
+      ],
+      "threshold_q": 2004
+    }
+  ]
+}

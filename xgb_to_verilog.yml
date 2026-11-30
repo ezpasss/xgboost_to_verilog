@@ -1,0 +1,9 @@
+name: xgb-fpga
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - xgboost
+  - matplotlib
+  - graphviz
+prefix: /home/rowan/miniconda3/envs/xgb-fpga
